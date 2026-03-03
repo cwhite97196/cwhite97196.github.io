@@ -1,0 +1,153 @@
+/* =============================
+   GLOBAL PAGE STYLE
+   ============================= */
+body {
+    margin: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: linear-gradient(135deg, #FFEEAD, #FFD1FF, #CDE7FF);
+    min-height: 100vh;
+}
+
+/* =============================
+   SITE HEADER
+   ============================= */
+header {
+    background: #222;
+    color: gold;
+    text-align: center;
+    padding: 25px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* =============================
+   NAVBAR
+   ============================= */
+nav {
+    width: 100%;
+    background: #222;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 1px solid #444;
+}
+
+nav a {
+    color: gold;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* =============================
+   MAIN CONTENT
+   ============================= */
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+/* =============================
+   FORM CARD STYLE
+   ============================= */
+form {
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #6DD3FF, #8E9CFF);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* =============================
+   MESSAGE COLORS
+   ============================= */
+.warning {
+    background: #ffecec;
+    color: #8b0000;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.success {
+    background: #ecfdf5;
+    color: #065f46;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* =============================
+   TABLE STYLE
+   ============================= */
+.professional-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.professional-table th {
+    background: linear-gradient(90deg, #6DD3FF, #8E9CFF);
+    color: white;
+    padding: 12px;
+}
+
+.professional-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.professional-table tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+.professional-table tr:hover {
+    background: #eee;
+}
+
+/* =============================
+   FOOTER
+   ============================= */
+footer {
+    background: #222;
+    color: gold;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    border-top: 1px solid #444;
+}
+
+footer p {
+    margin: 5px 0;
+}

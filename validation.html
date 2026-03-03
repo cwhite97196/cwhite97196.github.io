@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Validation | Christopher White II</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= SITE HEADER ================= -->
+    <header>
+        <h1>Christopher White II</h1>
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="validation.html">Validation</a>
+        <a href="palindrome.html">Palindrome</a>
+        <a href="boards.html">Objectives</a>
+        <a href="table.html">Table</a>
+        <a href="audio.html">Audio</a>
+        <a href="game.html">Game</a>
+    </nav>
+
+    <!-- ================= PAGE CONTENT ================= -->
+    <main>
+
+        <h2>String Validation</h2>
+        <p class="tagline">
+            Combine names, validate length, and reveal a secret.
+        </p>
+
+        <!-- ================= FORM ================= -->
+        <form id="userForm" novalidate>
+
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" maxlength="50" required>
+
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" maxlength="50" required>
+
+            <label for="zipCode">Zip Code</label>
+            <input type="text" id="zipCode" maxlength="5" required>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <!-- Output Areas -->
+        <div id="message"></div>
+        <div id="secret"></div>
+
+    </main>
+ <!-- Footer section containing university contact information -->
+
+    <footer>
+    <p>University of Advancing Technology</p>
+    <p>2625 W. Baseline Road</p>
+    <p>Tempe, AZ 85283-1056</p>
+</footer>
+    <!-- External JavaScript -->
+    <script src="js/validation.js"></script>
+
+</body>
+</html>
